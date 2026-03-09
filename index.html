@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NYXbooks | Premium Afro-Storytelling</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --brand-red: #e50914; 
+            --bg-dark: #050505;
+            --card-bg: #141414;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: white;
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        
+        nav {
+            display: flex; justify-content: space-between; padding: 20px 4%;
+            align-items: center; background: linear-gradient(to bottom, rgba(0,0,0,0.8) 0%, transparent 100%);
+            position: fixed; top: 0; width: 100%; z-index: 1000; box-sizing: border-box;
+        }
+
+        .logo { font-size: 1.8rem; font-weight: 900; color: var(--brand-red); letter-spacing: -1px; }
+
+        
+        .billboard {
+            height: 85vh;
+            position: relative;
+            background: linear-gradient(to right, #000 10%, transparent 60%), 
+                        url('https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=2025');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            padding: 0 4%;
+        }
+
+        .billboard-content { max-width: 600px; }
+        .billboard-title { font-size: 4rem; font-weight: 900; margin-bottom: 10px; text-transform: uppercase; }
+        .billboard-desc { font-size: 1.1rem; color: #ccc; margin-bottom: 25px; line-height: 1.4; }
+
+        .btn {
+            padding: 12px 30px; border-radius: 4px; border: none; font-weight: bold; cursor: pointer;
+            font-size: 1rem; margin-right: 10px; transition: 0.3s; text-decoration: none; display: inline-block;
+        }
+        .btn-play { background: white; color: black; }
+        .btn-info { background: rgba(109, 109, 110, 0.7); color: white; }
+        .btn:hover { opacity: 0.8; transform: scale(1.05); }
+
+        .row { padding: 40px 0 20px 4%; }
+        .row-title { font-size: 1.4rem; font-weight: 600; margin-bottom: 15px; color: #e5e5e5; }
+        
+        .row-posters {
+            display: flex; gap: 10px; overflow-x: scroll; scrollbar-width: none; padding: 20px 0;
+        }
+        .row-posters::-webkit-scrollbar { display: none; }
+
+        .poster {
+            min-width: 280px; height: 160px; background: var(--card-bg);
+            transition: transform 450ms; border-radius: 4px; overflow: hidden;
+            cursor: pointer; position: relative;
+        }
+        .poster:hover { transform: scale(1.1); z-index: 10; }
+        .poster img { width: 100%; height: 100%; object-fit: cover; opacity: 0.7; }
+
+        .poster-info {
+            position: absolute; bottom: 0; padding: 10px; background: linear-gradient(transparent, black);
+            width: 100%; box-sizing: border-box; font-size: 0.8rem;
+        }
+
+        .trending-number {
+            font-size: 4rem; font-weight: 900; color: rgba(255,255,255,0.1);
+            position: absolute; left: -10px; bottom: -10px; line-height: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">NYXBOOKS</div>
+        <div style="display: flex; gap: 20px; align-items: center;">
+            <a href="library.html" style="color: white; text-decoration: none; font-size: 0.85rem; font-weight: 600;">SERIES</a>
+            <a href="#" style="background: var(--brand-red); color: white; padding: 6px 15px; border-radius: 3px; font-weight: bold; text-decoration: none; font-size: 0.8rem;">SIGN IN</a>
+        </div>
+    </nav>
+
+    <header class="billboard">
+        <div class="billboard-content">
+            <div style="color: #46d369; font-weight: bold; margin-bottom: 10px;">98% Match</div>
+            <h1 class="billboard-title">The Laminated Lie</h1>
+            <p class="billboard-desc">
+                In the heart of Lagos, a First-Class engineer's degree becomes a death sentence. 
+                Survival isn't about intelligence—it's about grit.
+            </p>
+            <a href="laminated-1.html" class="btn btn-play">▶ Read First Chapter</a>
+            <button class="btn btn-info">ⓘ More Info</button>
+        </div>
+    </header>
+
+    <section class="row">
+        <h2 class="row-title">Trending Now</h2>
+        <div class="row-posters">
+            <a href="laminated-1.html" class="poster">
+                <div class="trending-number">1</div>
+                <img src="https://images.unsplash.com/photo-1533167649158-6d508895b680?q=80&w=1932" alt="Lagos Grits">
+                <div class="poster-info">The Laminated Lie • Lagos Grits</div>
+            </a>
+
+            <a href="crown-1.html" class="poster">
+                <div class="trending-number">2</div>
+                <img src="images/almost l.png" alt="IREMIDE">
+                <div class="poster-info">IREMIDE • Romance</div>
+            </a>
+
+            <div class="poster">
+                <div class="trending-number">3</div>
+                <div style="background: #222; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: #444;">NEW SERIES COMING</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="row">
+        <h2 class="row-title">NYX Original Series</h2>
+        <div class="row-posters">
+            <div class="poster" style="min-width: 400px; height: 220px;">
+                <div style="background: #111; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;">
+                    <span style="color: var(--brand-red); border: 1px solid var(--brand-red); padding: 5px 10px; border-radius: 4px; font-size: 0.7rem;">TRAILER</span>
+                    <p style="margin-left: 10px; font-size: 0.9rem;">ARU Official Teaser</p>
+                </div>
+            </div>
+            
+            <div class="poster" style="min-width: 400px; height: 220px;">
+                <div style="background: #111; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;">
+                    <span style="color: var(--brand-red); border: 1px solid var(--brand-red); padding: 5px 10px; border-radius: 4px; font-size: 0.7rem;">TRAILER</span>
+                    <p style="margin-left: 10px; font-size: 0.9rem;">The Crown of KZN: The Finale Teaser</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 100px 4% 40px 4%; color: #808080; font-size: 0.9rem;">
+        <div style="display: flex; gap: 50px; margin-bottom: 40px;">
+            <div>Help Center</div>
+            <div>Terms of Use</div>
+            <div>Privacy</div>
+            <div>Contact Us</div>
+        </div>
+        <p>&copy; 2026 NYXBOOKS. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NYXbooks | The Art of Story</title>
+    
+    <link rel="icon" type="image/png" href="favicon.png"> 
+    
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        .reader-count-wrapper {
+            font-size: 0.85em;
+            color: var(--color-accent);
+            font-weight: 600;
+            margin-top: 5px;
+            display: inline-block;
+            text-shadow: 0 0 8px rgba(218, 165, 32, 0.3);
+        }
+        .featured-reader-count {
+            color: var(--color-accent);
+            font-family: var(--font-body);
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            font-size: 0.8em;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">NYXbooks</div> 
+        <nav class="main-nav">
+            <a href="index.html" class="active">Home</a>
+            <a href="#">Archive</a>
+            <a href="#">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="featured-story">
+            <img src="images/shadow 1.png" alt="Featured Story" class="featured-img">
+            <div class="featured-content">
+                <span class="category">Fiction</span>
+                <div class="featured-reader-count"><span id="count-featured">0</span> Readers Witnessed</div>
+                <h2>The Shadows of Mount Cinder</h2>
+                <p>A gripping tale of ancient spirits and forgotten secrets hidden beneath the quiet veil of the night...</p>
+                <a href="story.html" class="read-more">Read Full Story →</a>
+            </div>
+        </section>
+
+        <hr class="section-divider"> 
+<section class="search-container">
+    <div class="search-wrap">
+        <input type="text" id="storySearch" placeholder="Search by genre, title, or keyword..." onkeyup="filterStories()">
+        <button class="search-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </button>
+    </div>
+</section>
+        <section class="recent-stories">
+    <h3>The Grand Library</h3>
+    <div class="story-grid">
+        
+        <article class="story-card">
+            <img src="images/almost l.png" alt="ALMOST LOVE" class="card-img">
+            <div class="card-details">
+                <p class="card-meta">Dec 10, 2025 · Romance</p>
+                <h4><a href="al-1.html">ALMOST LOVE</a></h4>
+                <div class="reader-count-wrapper"><span id="count-idan">0</span> Readers</div>
+            </div>
+        </article>
+
+        <article class="story-card">
+            <img src="images/Gemini_Generated_Image_pd88zapd88zapd88 (1).png" alt="Whispers" class="card-img">
+            <div class="card-details">
+                <p class="card-meta">Dec 05, 2025 · Mystery</p>
+                <h4><a href="#">Whispers from the Acher</a></h4>
+                <div class="reader-count-wrapper"><span id="count-whispers">0</span> Readers</div>
+            </div>
+        </article>
+
+        <article class="story-card">
+            <img src="images/Whisk_bbad0889a423b6dae25475223336179bdr.jpeg" alt="Don't Look Back" class="card-img">
+            <div class="card-details">
+                <p class="card-meta">Nov 28, 2025 · Thriller</p>
+                <h4><a href="dnb-1.html">Don't Look Back</a></h4>
+                <div class="reader-count-wrapper"><span id="count-dnb">0</span> Readers</div>
+            </div>
+        </article>
+
+        <article class="story-card">
+            <img src="images/SILK.jpeg" alt="The Silk Lagos" class="card-img">
+            <div class="card-details">
+                <p class="card-meta">Nov 20, 2025 · Legal Noir</p>
+                <h4><a href="SILK1.html">THE SILK LAGOS</a></h4>
+                <div class="reader-count-wrapper"><span id="count-silk">0</span> Readers</div>
+            </div>
+        </article>
+        
+        <article class="story-card">
+            <img src="images/Haunted mansion under stormy skies.png" alt="ODE N’OJI" class="card-img">
+            <div class="card-details">
+                <p class="card-meta">Nov 15, 2025 · Horror</p>
+                <h4><a href="rd-1.html">ODE N’OJI</a></h4>
+                <div class="reader-count-wrapper"><span id="count-dune">0</span> Readers</div>
+            </div>
+        </article>
+
+        <article class="story-card">
+            <img src="images/VERDANT.jpeg" alt="Verdant" class="card-img">
+            <div class="card-details">
+                <p class="card-meta">Nov 08, 2025 · Fantasy</p>
+                <h4><a href="tgs-1.html">Verdant</a></h4>
+                <div class="reader-count-wrapper"><span id="count-verdant">0</span> Readers</div>
+            </div>
+        </article>
+
+        <article class="story-card placeholder-card">
+            <img src="images/VERDANT.jpeg" alt="The Crown" class="card-img">
+            <div class="card-details">
+                <p class="card-meta">Nov 08, 2025 · Fantasy</p>
+                <h4><a href="crown-1.html">The Crown of KZN</a></h4>
+                <div class="reader-count-wrapper"><span id="count-verdant">0</span> Readers</div>
+            </div>
+        </article>
+            
+
+      <article class="story-card">
+            <img src="images/Haunted mansion under stormy skies.png" alt="THE UNFINISHED" class="card-img">
+            <div class="card-details">
+                <p class="card-meta">Nov 15, 2025 · Horror</p>
+                <h4><a href="rd-1.html">THE UNFINISHED</a></h4>
+                <div class="reader-count-wrapper"><span id="count-dune">0</span> Readers</div>
+            </div>
+        </article> 
+
+      <article class="story-card">
+            <img src="images/Haunted mansion under stormy skies.png" alt="" class="card-img">
+            <div class="card-details">
+                <p class="card-meta">Nov 15, 2025 · Horror</p>
+                <h4><a href="laminated-1.html">The Laminated Lie</a></h4>
+                <div class="reader-count-wrapper"><span id="count-dune">0</span> Readers</div>
+            </div>
+        </article>  
+
+        <article class="story-card">
+            <img src="images/ChatGPT Image Mar 5, 2026, 05_43_41 PM.png" alt="ODE N’OJI" class="card-img">
+            <div class="card-details">
+                <p class="card-meta">Nov 15, 2025 · Horror</p>
+                <h4><a href="qb-1.html">the Queen of Benue</a></h4>
+                <div class="reader-count-wrapper"><span id="count-dune">0</span> Readers</div>
+            </div>
+        </article>  
+
+        <article class="story-card">
+            <img src="images/Haunted mansion under stormy skies.png" alt="ODE N’OJI" class="card-img">
+            <div class="card-details">
+                <p class="card-meta">Nov 15, 2025 · thriller</p>
+                <h4><a href="rd-1.html">OCTOBER 1</a></h4>
+                <div class="reader-count-wrapper"><span id="count-dune">0</span> Readers</div>
+            </div>
+        </article>  
+
+        <article class="story-card">
+            <img src="images/Haunted mansion under stormy skies.png" alt="ODE N’OJI" class="card-img">
+            <div class="card-details">
+                <p class="card-meta">Nov 15, 2025 · Fantasy</p>
+                <h4><a href="rd-1.html">ARU</a></h4>
+                <div class="reader-count-wrapper"><span id="count-dune">0</span> Readers</div>
+            </div>
+        </article>  
+
+       
+    </div>
+</section>
+
+        <section class="newsletter-section">
+            <div class="newsletter-box">
+                <h3>Join the Inner Circle</h3>
+                <p>Be the first to know when a new journey begins. Get notified of every new book release.</p>
+                <form action="#" method="POST" class="newsletter-form">
+                    <input type="email" name="email" placeholder="Your email address" required>
+                    <button type="submit">Notify Me</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 NYXbooks | All Rights Reserved</p>
+        <div class="footer-links">
+            <a href="#">Privacy</a>
+            <a href="#">Contact</a>
+        </div>
+    </footer>
+
+    <script>
+    // 1. THIS FUNCTION HANDLES THE SEARCH/FILTERING
+    function filterStories() {
+        
+        let input = document.getElementById('storySearch').value.toLowerCase();
+        
+        let cards = document.getElementsByClassName('story-card');
+
+        for (let i = 0; i < cards.length; i++) {
+    
+            let cardContent = cards[i].textContent.toLowerCase();
+            
+            if (cardContent.includes(input)) {
+                cards[i].style.display = ""; 
+            } else {
+                cards[i].style.display = "none"; 
+            }
+        }
+    }
+
+    
+    function loadReaderCounts() {
+        const storyStats = [
+            { key: 'nyx_cinder_feat', id: 'count-featured' },
+            { key: 'nyx_idan', id: 'count-idan' },
+            { key: 'nyx_whispers', id: 'count-whispers' },
+            { key: 'nyx_dnb', id: 'count-dnb' },
+            { key: 'nyx_clockwork', id: 'count-clockwork' },
+            { key: 'nyx_dune', id: 'count-dune' },
+            { key: 'nyx_verdant', id: 'count-verdant' }
+        ];
+
+        storyStats.forEach(story => {
+            fetch(`https://api.countapi.xyz/hit/nyxbooks.com/${story.key}`)
+                .then(res => res.json())
+                .then(data => {
+                    const el = document.getElementById(story.id);
+                    if(el) el.innerText = data.value.toLocaleString();
+                })
+                .catch(err => console.log('Count Error:', err));
+        });
+    }
+
+    
+    document.addEventListener('DOMContentLoaded', loadReaderCounts);
+</script>
+
+</body>
+</html>
